@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #eeeeee;
+}
+
+header {
+    background: navy;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+header img {
+    display: block;
+    margin: auto;
+}
+
+nav {
+    background: steelblue;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+main {
+    padding: 15px;
+}
+
+section {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.bienvenida {
+    background: lightblue;
+}
+
+.seccion-destacada {
+    background: lightyellow;
+}
+
+article {
+    background: #eeeeee;
+    padding: 10px;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+th {
+    background: steelblue;
+    color: white;
+}
+
+footer {
+    background: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
